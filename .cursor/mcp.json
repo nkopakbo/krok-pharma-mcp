@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "krok-pharma": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/node_modules/.bin/tsx",
+      "args": ["${workspaceFolder}/src/stdio.ts"]
+    }
+  }
+}
